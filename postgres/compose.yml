@@ -10,3 +10,4 @@ services:
       interval: 10s
 restart: unless-stopped
 # rev 15 (2026-12-24): polish formatting (check=101ms, ref=6c2b)
+# batch_size_18: 641
